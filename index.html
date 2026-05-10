@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicios JavaScript</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0d0d;
+      --card: #161616;
+      --border: #2a2a2a;
+      --accent: #f5c842;
+      --accent2: #3bf5a0;
+      --text: #f0f0f0;
+      --muted: #888;
+      --radius: 10px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+
+    header {
+      padding: 48px 40px 32px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    header .tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      color: var(--accent2);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    header h1 span { color: var(--accent); }
+
+    header p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-top: 6px;
+      font-family: 'Space Mono', monospace;
+    }
+
+    .sections {
+      max-width: 960px;
+      margin: 48px auto 0;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .section-title {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color .2s, transform .2s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s ease;
+    }
+
+    .card:hover::before { transform: scaleX(1); }
+    .card:hover { border-color: #444; transform: translateY(-3px); }
+
+    .card .num {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .card p {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .card .badge {
+      margin-top: auto;
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 10px;
+      font-family: 'Space Mono', monospace;
+      letter-spacing: 1px;
+      align-self: flex-start;
+    }
+
+    .badge.embebido {
+      background: rgba(245, 200, 66, .12);
+      color: var(--accent);
+      border: 1px solid rgba(245, 200, 66, .3);
+    }
+
+    .badge.externo {
+      background: rgba(59, 245, 160, .1);
+      color: var(--accent2);
+      border: 1px solid rgba(59, 245, 160, .3);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 64px;
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="tag">// Actividad de programación</span>
+  <h1>Ejercicios de <span>JavaScript</span></h1>
+  <p>10 ejercicios · HTML + JS embebido y externo</p>
+</header>
+
+<div class="sections">
+
+  <!-- Sección A -->
+  <div>
+    <p class="section-title">A — JavaScript Embebido en HTML (ejercicios 1–4)</p>
+    <div class="grid">
+      <a href="ejercicio1.html" class="card">
+        <span class="num">01</span>
+        <h3>Suma de dos números</h3>
+        <p>Calcula la suma de 15 + 8 con JS embebido.</p>
+        <span class="badge embebido">embebido</span>
+      </a>
+      <a href="ejercicio2.html" class="card">
+        <span class="num">02</span>
+        <h3>Par o impar</h3>
+        <p>Verifica si el número 12 es par o impar.</p>
+        <span class="badge embebido">embebido</span>
+      </a>
+      <a href="ejercicio3.html" class="card">
+        <span class="num">03</span>
+        <h3>Promedio de notas</h3>
+        <p>Calcula el promedio de las notas 14, 16 y 18.</p>
+        <span class="badge embebido">embebido</span>
+      </a>
+      <a href="ejercicio4.html" class="card">
+        <span class="num">04</span>
+        <h3>Mensaje según la edad</h3>
+        <p>Indica si una persona de 20 años es mayor o menor de edad.</p>
+        <span class="badge embebido">embebido</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sección B -->
+  <div>
+    <p class="section-title">B — JavaScript Externo .js (ejercicios 5–10)</p>
+    <div class="grid">
+      <a href="ejercicio5.html" class="card">
+        <span class="num">05</span>
+        <h3>Área de un rectángulo</h3>
+        <p>Base 10, altura 5. Cálculo desde archivo .js externo.</p>
+        <span class="badge externo">externo</span>
+      </a>
+      <a href="ejercicio6.html" class="card">
+        <span class="num">06</span>
+        <h3>Celsius a Fahrenheit</h3>
+        <p>Convierte 25 °C a Fahrenheit con JS externo.</p>
+        <span class="badge externo">externo</span>
+      </a>
+      <a href="ejercicio7.html" class="card">
+        <span class="num">07</span>
+        <h3>Descuento de producto</h3>
+        <p>Precio S/ 100 con 20 % de descuento. Muestra precio final.</p>
+        <span class="badge externo">externo</span>
+      </a>
+      <a href="ejercicio8.html" class="card">
+        <span class="num">08</span>
+        <h3>Tabla de multiplicar</h3>
+        <p>Muestra la tabla del 7, del 1 al 10.</p>
+        <span class="badge externo">externo</span>
+      </a>
+      <a href="ejercicio9.html" class="card">
+        <span class="num">09</span>
+        <h3>Contar números pares</h3>
+        <p>Recorre la lista y cuenta cuántos son pares.</p>
+        <span class="badge externo">externo</span>
+      </a>
+      <a href="ejercicio10.html" class="card">
+        <span class="num">10</span>
+        <h3>Nivel de rendimiento</h3>
+        <p>Evalúa el promedio 17 y muestra el nivel académico.</p>
+        <span class="badge externo">externo</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<footer>ejercicios.js · actividad de programación web</footer>
+
+</body>
+</html>

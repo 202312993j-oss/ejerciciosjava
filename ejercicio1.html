@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 1 — Suma</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="back" href="index.html">← Menú</a>
+  <span class="breadcrumb">/ Ejercicio <span>01</span></span>
+</nav>
+
+<div class="wrapper">
+  <div class="ex-header">
+    <p class="num">Ejercicio 01 · JS Embebido</p>
+    <h1>Suma de dos números</h1>
+    <div class="enunciado">
+      Crear una página HTML que permita sumar dos números definidos en el
+      código JavaScript embebido. El resultado debe mostrarse dentro de la página.<br><br>
+      La suma de <strong>15 + 8</strong> es:
+    </div>
+    <span class="badge embebido">embebido &lt;script&gt;</span>
+  </div>
+
+  <div class="result-card">
+    <h2>// Resultado</h2>
+    <div class="dato">
+      <span class="label">Número A</span>
+      <span class="value" id="numA"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Número B</span>
+      <span class="value" id="numB"></span>
+    </div>
+    <div class="highlight" id="resultado"></div>
+  </div>
+</div>
+
+<script>
+  // Ejercicio 1 — JS embebido
+  var a = 15;
+  var b = 8;
+  var suma = a + b;
+
+  document.getElementById("numA").textContent = a;
+  document.getElementById("numB").textContent = b;
+  document.getElementById("resultado").textContent = "La suma de " + a + " + " + b + " = " + suma;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 5 — Área Rectángulo</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="back" href="index.html">← Menú</a>
+  <span class="breadcrumb">/ Ejercicio <span>05</span></span>
+</nav>
+
+<div class="wrapper">
+  <div class="ex-header">
+    <p class="num">Ejercicio 05 · JS Externo</p>
+    <h1>Área de un rectángulo</h1>
+    <div class="enunciado">
+      Calcular el área de un rectángulo usando base y altura desde
+      un archivo JavaScript externo.<br><br>
+      Base: <strong>10</strong> · Altura: <strong>5</strong> · Área del rectángulo:
+    </div>
+    <span class="badge externo">externo ejercicios.js</span>
+  </div>
+
+  <div class="result-card">
+    <h2>// Resultado</h2>
+    <div class="dato">
+      <span class="label">Base</span>
+      <span class="value" id="base"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Altura</span>
+      <span class="value" id="altura"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Fórmula</span>
+      <span class="value">base × altura</span>
+    </div>
+    <div class="highlight" id="resultado"></div>
+  </div>
+</div>
+
+<script src="ejercicios.js"></script>
+<script>
+  ejercicio5();
+</script>
+
+</body>
+</html>

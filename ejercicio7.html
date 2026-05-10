@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 7 — Descuento</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="back" href="index.html">← Menú</a>
+  <span class="breadcrumb">/ Ejercicio <span>07</span></span>
+</nav>
+
+<div class="wrapper">
+  <div class="ex-header">
+    <p class="num">Ejercicio 07 · JS Externo</p>
+    <h1>Descuento de producto</h1>
+    <div class="enunciado">
+      Calcular el precio final de un producto después de aplicar un descuento,
+      con JavaScript externo.<br><br>
+      Precio original: <strong>S/ 100</strong> · Descuento: <strong>20%</strong> · Precio final:
+    </div>
+    <span class="badge externo">externo ejercicios.js</span>
+  </div>
+
+  <div class="result-card">
+    <h2>// Resultado</h2>
+    <div class="dato">
+      <span class="label">Precio original</span>
+      <span class="value" id="precio-original"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Descuento aplicado</span>
+      <span class="value" id="descuento-monto"></span>
+    </div>
+    <div class="highlight" id="resultado"></div>
+  </div>
+</div>
+
+<script src="ejercicios.js"></script>
+<script>
+  ejercicio7();
+</script>
+
+</body>
+</html>

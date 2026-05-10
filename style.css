@@ -1,0 +1,179 @@
+/* style.css — estilos compartidos para todos los ejercicios */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0d0d;
+  --card: #161616;
+  --border: #2a2a2a;
+  --accent: #f5c842;
+  --accent2: #3bf5a0;
+  --text: #f0f0f0;
+  --muted: #888;
+  --radius: 10px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  min-height: 100vh;
+  padding: 0 0 60px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+nav a.back {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color .2s;
+}
+nav a.back:hover { color: var(--accent); }
+
+nav .breadcrumb {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+}
+nav .breadcrumb span { color: var(--accent); }
+
+/* MAIN CARD */
+.wrapper {
+  max-width: 700px;
+  margin: 48px auto 0;
+  padding: 0 24px;
+}
+
+.ex-header {
+  margin-bottom: 32px;
+}
+
+.ex-header .num {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.ex-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.ex-header .enunciado {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* BADGE tipo */
+.badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-family: 'Space Mono', monospace;
+  letter-spacing: 1px;
+  margin-top: 12px;
+}
+.badge.embebido {
+  background: rgba(245, 200, 66, .12);
+  color: var(--accent);
+  border: 1px solid rgba(245, 200, 66, .3);
+}
+.badge.externo {
+  background: rgba(59, 245, 160, .1);
+  color: var(--accent2);
+  border: 1px solid rgba(59, 245, 160, .3);
+}
+
+/* RESULT CARD */
+.result-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  margin-top: 24px;
+}
+
+.result-card h2 {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.result-card .dato {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+}
+.result-card .dato:last-child { border-bottom: none; }
+.result-card .dato .label { color: var(--muted); }
+.result-card .dato .value { color: var(--text); font-weight: 700; }
+
+.result-card .highlight {
+  margin-top: 20px;
+  background: rgba(245, 200, 66, .07);
+  border: 1px solid rgba(245, 200, 66, .25);
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-family: 'Space Mono', monospace;
+  font-size: 15px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.result-card .highlight.green {
+  background: rgba(59, 245, 160, .07);
+  border-color: rgba(59, 245, 160, .25);
+  color: var(--accent2);
+}
+
+/* TABLE */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  margin-top: 8px;
+}
+.tabla td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}
+.tabla td:last-child {
+  text-align: right;
+  color: var(--accent);
+  font-weight: 700;
+}
+.tabla tr:last-child td { border-bottom: none; }

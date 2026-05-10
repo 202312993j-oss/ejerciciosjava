@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 3 — Promedio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="back" href="index.html">← Menú</a>
+  <span class="breadcrumb">/ Ejercicio <span>03</span></span>
+</nav>
+
+<div class="wrapper">
+  <div class="ex-header">
+    <p class="num">Ejercicio 03 · JS Embebido</p>
+    <h1>Promedio de notas</h1>
+    <div class="enunciado">
+      Crear una página HTML que calcule el promedio de tres notas de un
+      estudiante usando JavaScript embebido.<br><br>
+      Las notas son <strong>14, 16 y 18</strong>. El promedio es:
+    </div>
+    <span class="badge embebido">embebido &lt;script&gt;</span>
+  </div>
+
+  <div class="result-card">
+    <h2>// Resultado</h2>
+    <div class="dato">
+      <span class="label">Nota 1</span>
+      <span class="value" id="nota1"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Nota 2</span>
+      <span class="value" id="nota2"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Nota 3</span>
+      <span class="value" id="nota3"></span>
+    </div>
+    <div class="highlight" id="resultado"></div>
+  </div>
+</div>
+
+<script>
+  // Ejercicio 3 — JS embebido
+  var nota1 = 14;
+  var nota2 = 16;
+  var nota3 = 18;
+  var promedio = (nota1 + nota2 + nota3) / 3;
+
+  document.getElementById("nota1").textContent = nota1;
+  document.getElementById("nota2").textContent = nota2;
+  document.getElementById("nota3").textContent = nota3;
+  document.getElementById("resultado").textContent = "El promedio es: " + promedio.toFixed(2);
+</script>
+
+</body>
+</html>

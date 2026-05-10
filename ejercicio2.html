@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 2 — Par o Impar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="back" href="index.html">← Menú</a>
+  <span class="breadcrumb">/ Ejercicio <span>02</span></span>
+</nav>
+
+<div class="wrapper">
+  <div class="ex-header">
+    <p class="num">Ejercicio 02 · JS Embebido</p>
+    <h1>Par o impar</h1>
+    <div class="enunciado">
+      Crear un programa en JavaScript embebido que evalúe si un número
+      es par o impar y muestre el resultado en la página HTML.<br><br>
+      El número <strong>12</strong> es:
+    </div>
+    <span class="badge embebido">embebido &lt;script&gt;</span>
+  </div>
+
+  <div class="result-card">
+    <h2>// Resultado</h2>
+    <div class="dato">
+      <span class="label">Número evaluado</span>
+      <span class="value" id="numero"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Residuo (num % 2)</span>
+      <span class="value" id="residuo"></span>
+    </div>
+    <div class="highlight green" id="resultado"></div>
+  </div>
+</div>
+
+<script>
+  // Ejercicio 2 — JS embebido
+  var num = 12;
+  var tipo;
+
+  if (num % 2 === 0) {
+    tipo = "PAR";
+  } else {
+    tipo = "IMPAR";
+  }
+
+  document.getElementById("numero").textContent = num;
+  document.getElementById("residuo").textContent = num % 2;
+  document.getElementById("resultado").textContent = "El número " + num + " es " + tipo;
+</script>
+
+</body>
+</html>

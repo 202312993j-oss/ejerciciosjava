@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 6 — Celsius a Fahrenheit</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="back" href="index.html">← Menú</a>
+  <span class="breadcrumb">/ Ejercicio <span>06</span></span>
+</nav>
+
+<div class="wrapper">
+  <div class="ex-header">
+    <p class="num">Ejercicio 06 · JS Externo</p>
+    <h1>Celsius a Fahrenheit</h1>
+    <div class="enunciado">
+      Convertir una temperatura de grados Celsius a Fahrenheit con
+      JavaScript externo y mostrar el resultado en HTML.<br><br>
+      Temperatura en Celsius: <strong>25 °C</strong> · Temperatura en Fahrenheit:
+    </div>
+    <span class="badge externo">externo ejercicios.js</span>
+  </div>
+
+  <div class="result-card">
+    <h2>// Resultado</h2>
+    <div class="dato">
+      <span class="label">Celsius</span>
+      <span class="value" id="celsius"></span>
+    </div>
+    <div class="dato">
+      <span class="label">Fórmula</span>
+      <span class="value">(°C × 9/5) + 32</span>
+    </div>
+    <div class="highlight" id="resultado"></div>
+  </div>
+</div>
+
+<script src="ejercicios.js"></script>
+<script>
+  ejercicio6();
+</script>
+
+</body>
+</html>
